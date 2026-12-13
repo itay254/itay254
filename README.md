@@ -12,7 +12,7 @@ Computer networking · Cybersecurity
 
 ## Projects
 
-- [Maria Explorer](https://github.com/itay254/maria-explorer): A file explorer written in Rust, designed to replace Windows Explorer.
+[Maria Explorer](https://github.com/itay254/maria-explorer): A file explorer written in Rust, designed to replace Windows Explorer.
 
 ## Contact
 
