@@ -1,16 +1,19 @@
-## Hi there 👋
+# Itay Avisar
 
-<!--
-**itay254/itay254** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work with C++, Rust, and Java, with an interest in networking and cybersecurity.
 
-Here are some ideas to get you started:
+## Languages
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+C++ · Rust · Java
+
+## Interests
+
+Computer networking · Cybersecurity
+
+## Projects
+
+- [Maria Explorer](https://github.com/itay254/maria-explorer): A file explorer written in Rust, designed to replace Windows Explorer.
+
+## Contact
+
+itayavisar44@gmail.com
